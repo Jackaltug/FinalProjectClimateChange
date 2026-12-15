@@ -1,0 +1,4 @@
+0 Glass Trash
+1 metaltrash
+2 papertrash
+3 plastictrash
